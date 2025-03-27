@@ -16,7 +16,7 @@ Mediation Adapter for AppLovin to use with Google Mobile Ads.
   s.source_files = 'Classes/**/*'
   s.public_header_files = 'Classes/**/*.h'
   s.dependency 'Flutter'
-  s.dependency 'GoogleMobileAdsMediationAppLovin', '~> 12.4.2.0'
+  s.dependency 'GoogleMobileAdsMediationAppLovin', '~> 12.6.0.0'
   s.platform = :ios, '12.0'
   s.static_framework = true
 
