@@ -52,7 +52,7 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 40
     steps:
-      - uses: swift-actions/setup-swift@v2
+      - uses: swift-actions/setup-swift@v3
         with:
           swift-version: "5.7.2"
       - uses: actions/checkout@692973e3d937129bcbf40652eb9f2f61becf3332
